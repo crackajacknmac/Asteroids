@@ -1,5 +1,6 @@
 import pygame
 from constants import SCREEN_WIDTH, SCREEN_HEIGHT
+from logger import log_state
 def main():
     print("Starting Asteroids...")
     print(f"Screen width: {SCREEN_WIDTH}")
