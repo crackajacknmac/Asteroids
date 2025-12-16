@@ -1,4 +1,6 @@
 import pygame
+from constants import LINE_WIDTH
+
 
 # Base class for game objects
 class CircleShape(pygame.sprite.Sprite):
@@ -14,8 +16,7 @@ class CircleShape(pygame.sprite.Sprite):
         self.radius = radius
 
     def draw(self, screen):
-        # must override
-        pass
+        screen.fill("white", self.triangle(LINE_WIDTH))
 
     def update(self, dt):
         # must override
